@@ -1,0 +1,32 @@
+# Build directories
+build/
+cmake-build-*/
+Builds/
+
+# IDEs
+.vscode/
+.idea/
+*.xcodeproj/
+*.xcworkspace/
+
+# JUCE
+JuceLibraryCode/
+*.jucer.bak
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# Compiled plugins
+*.component
+*.vst3
+*.app
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.cmake
+
+# Dependencies
+_deps/
